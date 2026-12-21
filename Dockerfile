@@ -1,6 +1,6 @@
 FROM hashicorp/terraform:1.17.3 as terraform
 
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 ENV COLLECTION_VERSION=v4.27.1
 ENV MONITORS_VERSION=v1.2.5
